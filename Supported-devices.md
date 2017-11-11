@@ -6,7 +6,7 @@ Currently supported/tested devices:
 
 Manufacturer        | Device | Detected | Layout | Images | Input | Remark
 --------------------|--------|----------|--------|--------|-------|-------
-**Asus Aura**       | all    | ~ | -      | -      | -     |
+**Asus Aura**       | all    | ~        | -      | -      | -     | Only x86 supported
 Asus Aura | Asus Prime X370-Pro | ~ | - | - | - | Works as a generic device without the ability to read colors from
 **CoolerMaster**    | all    | +        | -      | -      | +     |
 **Corsair**         | all    | +        | + (not 100 % accurate) | -      | -     |
@@ -17,7 +17,7 @@ Corsair | K95 RGB Platinum | + | ~ [Physical: UK] (Logical: BE, CH, DE, ES, EU_I
 **Logitech**        | all    | -        | -      | -      | -     |
 Logitech | G610 | + | ~ [Physical: UK] (Logical: DE, ???) | - | - | Not a RGB-device, only brightness (per key) is used
 Logitech | G910 | + | ~ [Physical: UK] (Logical: DE, ???) | DE | - |   
-**MSI Mythic Light**| all    | ?        | ?      | ?      | ?     |
+**MSI Mythic Light**| all    | ?        | -      | -      | -     |
 **Novation**        | all    | -        | -      | -      | -     |
 Novation | Launchpad S | + | + | + | - | Not really a RGB device - supports only 3 brightness-steps of green, yellow and red
 **Phillips HUE**    | all    | ?        | ?      | ?      | ?     |
