@@ -21,5 +21,5 @@ Logitech | G910 | + | ~ [Physical: UK] (Logical: DE, ???) | DE | - |
 **Novation**        | all    | -        | -      | -      | -     |
 Novation | Launchpad S | + | + | + | - | Not really a RGB device - supports only 3 brightness-steps of green, yellow and red
 **Phillips HUE**    | all    | ?        | ?      | ?      | ?     |
-**Razer**           | all    | ?        | ?      | ?      | ?     |
+**Razer**           | all    | +        | -      | -      | -     |
 **Roccat**          | all    | ?        | ?      | ?      | ?     |
