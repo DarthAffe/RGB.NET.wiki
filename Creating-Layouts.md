@@ -35,7 +35,7 @@ Each Led-element must have an **Id**-Attribute specifying the [Id](https://githu
    - "~" Acts as - but not from the start but the end of the led.
    - "~0" (0 can be any number) Acts as -0 but not from the start but the end of the led.   
    
-**Y**  See X.
+**Y**  See X.   
 **Width**  The width of a led can either be specified relative to the LedUnitWidth of the device by setting a value like 1.25 or 2, or as a absolute value by adding the mm suffix like 18mm.   
 **Height**  See Width
 
