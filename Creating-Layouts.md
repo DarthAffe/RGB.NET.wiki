@@ -1,7 +1,7 @@
-Layouts are XML-files containing detailed information on the size and LED alignments of the specific device. Image-mappings for the UI can (should) be included too.   
-Each layout represents exactly one physical layout. This could be for example a US-keyboard, or a UK-keyboard (note that for example DE or FR wouldn't be a own layout, since the keys are physically aligned in the same way as the UK keyboard, they are only logically different used!)   
+Layouts are XML-files containing detailed information on the size and LED alignments of a specific device. Image-mappings for the UI can (should) be included too.   
+Each layout represents exactly one physical layout. This could be for example a US-keyboard, or a UK-keyboard (note that for example DE or FR wouldn't be its own layout, since the keys are physically aligned in the same way as the UK keyboard, they are only logically different!)   
    
-Layouts can be grouped into three different parts of which the first are required, the third is optional.
+Layouts can be grouped into three different parts of which the first two are required, the third is optional.
 1. General information about the device.
 2. LED-data specifying which LEDs are on the device and how they are aligned.
 3. Image-Layouts
@@ -42,8 +42,8 @@ Each Led-element must have an **Id**-Attribute specifying the [Id](https://githu
 **Height**  See Width
 
 ## 3. Image-Layouts
-Adding image-layout data is quite easy. Just create a _LedImageLayout_-element inside the _LedImageLayouts_-element for every layout specifying the logical layout name in the _Layout_-attribute.  
-After that you can add _LedImage_-elements to the _LedImages_-array for every led you layouted above. There are only two attributes required, **Id** and **Image** which contains the LedId ind the path to the image.
+Adding image-layout data is quite easy. Just create a _LedImageLayout_-element inside the _LedImageLayouts_-element for every layout specifying the logical layout name (Remember: DE and FR, etc) in the _Layout_-attribute.  
+After that you can add _LedImage_-elements to the _LedImages_-array for every led you laid out above. There are only two attributes required, **Id** and **Image** which contains the LedId ind the path to the image.
 
 ## Example Layout
 ```XML
