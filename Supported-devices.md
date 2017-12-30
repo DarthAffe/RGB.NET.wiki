@@ -7,7 +7,7 @@ Currently supported/tested devices:
 Manufacturer        | Device | Detected | Layout | Images | Input | Remark
 --------------------|--------|----------|--------|--------|-------|-------
 **Asus Aura**       | all    | ~        | -      | -      | -     | Only x86 supported
-Asus Aura | Asus Prime X370-Pro | ~ | - | - | - | Works as a generic device without the ability to read colors from
+Asus Aura | Asus Prime X370-Pro | + | + | + | - | 
 **CoolerMaster**    | all    | +        | -      | -      | +     |
 **Corsair**         | all    | +        | + (not 100 % accurate) | -      | -     |
 Corsair | K70 RGB | + | ~ [Physical: UK] (Logical: BE, CH, DE, ES, EU, FR, IT, ND, MEX, RU, UK, US_Int) | DE, EU | - |
